@@ -2,7 +2,7 @@
 
 A continuación se presenta un índice de la wiki con las páginas organizadas en función del proyecto/área a la que pertenecen.
 
-Para agregar una página, crearla y luego agregarla a la tabla correspondiente, y al [side bar](_Sidebar).
+Para agregar una página, crearla y luego agregarla a la tabla correspondiente, y a la barra de navegación. Si es necesario se pueden agregar secciones y subtítulos.
 
 ## Infraestructura
 
