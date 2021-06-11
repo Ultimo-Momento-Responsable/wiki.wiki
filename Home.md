@@ -4,6 +4,12 @@ A continuación se presenta un índice de la wiki con las páginas organizadas e
 
 Para agregar una página, crearla y luego agregarla a la tabla correspondiente, y a la barra de navegación. Si es necesario se pueden agregar secciones y subtítulos.
 
+## Misceláneo
+
+| Link | Descripción |
+|-|-|
+| [¿Cómo sé desde qué branch fue creada mi branch?](¿Cómo-sé-desde-qué-branch-fue-creada-mi-branch?) | Pequeño tutorial para averiguar la rama desde la cual se creó la rama actual en la que estamos. |
+
 ## Infraestructura
 
 | Link | Descripción |
