@@ -11,7 +11,7 @@
 
 
 # AgilMente Core
-
+[Troubleshooting: Lombok](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Instalacion-Lombok)
 
 
 # AgilMente Control Panel
