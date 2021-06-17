@@ -26,7 +26,7 @@ Para agregar una página, crearla y luego agregarla a la tabla correspondiente, 
 
 | Link | Descripción |
 |-|-|
-|[Troubleshooting: Lombok](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Instalacion-Lombok) |Instalacion de Lombok |
+|[Troubleshooting: Lombok](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Instalacion-Lombok) |Tutorial sobre instalacion de Lombok, el cual es parte fundamental para correr el entorno de SpringToolSuite|
 
 ## [AgilMente Control Panel](https://github.com/Ultimo-Momento-Responsable/agilmente-cp)
 
