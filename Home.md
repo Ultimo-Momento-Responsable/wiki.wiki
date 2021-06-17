@@ -26,7 +26,7 @@ Para agregar una página, crearla y luego agregarla a la tabla correspondiente, 
 
 | Link | Descripción |
 |-|-|
-| | |
+|https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Instalacion-Lombok |Instalacion de Lombok |
 
 ## [AgilMente Control Panel](https://github.com/Ultimo-Momento-Responsable/agilmente-cp)
 
