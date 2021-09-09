@@ -1,5 +1,5 @@
 # Planning
-**Post localhost:8080/planning**<br>
+## Post localhost:8080/planning<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -20,7 +20,7 @@
 }
 ```
 
-**Get localhost:8080/planning**<br>
+## Get localhost:8080/planning<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -239,7 +239,7 @@
 }
 ```
 
-**Get localhost:8080/planning/planningOverview**<br>
+## Get localhost:8080/planning/planningOverview<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -270,7 +270,7 @@
 }
 ```
 
-**Get localhost:8080/planning/{id}**<br>
+## Get localhost:8080/planning/{id}<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -304,7 +304,7 @@
 }
 ```
 
-**Get localhost:8080/planning/patient_{id}**<br>
+## Get localhost:8080/planning/patient_{id}<br>
 **JSON de ejemplo:**<br>
 ```
 [
@@ -496,7 +496,7 @@
 ]
 ```
 
-**Get localhost:8080/planning/mobile_patient_{id}**<br>
+## Get localhost:8080/planning/mobile_patient_{id}<br>
 **JSON de ejemplo:**<br>
 ```
 {
