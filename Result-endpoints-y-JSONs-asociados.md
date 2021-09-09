@@ -1,5 +1,5 @@
 # Results
-**Post localhost:8080/results/encuentra-al-nuevo**<br>
+## Post localhost:8080/results/encuentra-al-nuevo<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -14,7 +14,7 @@
 }
 ```
 
-**Post localhost:8080/results/encuentra-al-repetido**<br>
+## Post localhost:8080/results/encuentra-al-repetido<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -29,7 +29,7 @@
 }
 ```
 
-**Get localhost:8080/results/encuentra-al-repetido/{id}**<br>
+## Get localhost:8080/results/encuentra-al-repetido/{id}<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -64,7 +64,7 @@
 }
 ```
 
-**Get localhost:8080/results**<br>
+## Get localhost:8080/results<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -181,7 +181,7 @@
 }
 ```
 
-**Get localhost:8080/results/by-patient/{id}**<br>
+## Get localhost:8080/results/by-patient/{id}<br>
 **JSON de ejemplo:**<br>
 ```
 {
