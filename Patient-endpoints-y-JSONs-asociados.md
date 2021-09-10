@@ -78,37 +78,6 @@
 }
 ```
 
-## Get localhost:8080/patient/<br>
-**JSON de ejemplo:**<br>
-```
-{
-    "content": [
-        {
-            "planningId": 17,
-            "patientName": "Julián Marquez",
-            "professionalName": "Jorgelina Cordero",
-            "stateName": "Vigente",
-            "startDate": "09-09-2021",
-            "dueDate": "17-09-2021"
-        }
-    ],
-    "pageable": "INSTANCE",
-    "last": true,
-    "totalPages": 1,
-    "totalElements": 1,
-    "first": true,
-    "numberOfElements": 1,
-    "size": 1,
-    "number": 0,
-    "sort": {
-        "sorted": false,
-        "unsorted": true,
-        "empty": true
-    },
-    "empty": false
-}
-```
-
 ## Get localhost:8080/patient/listed<br>
 **JSON de ejemplo:**<br>
 ```
@@ -338,7 +307,7 @@
 
 ## Get localhost:8080/patient/lc{loginCode}<br>
 **JSON de ejemplo:**<br>
-```
+´´´
 {
     "id": 1,
     "firstName": "Julián",
@@ -350,4 +319,4 @@
     "enabled": false,
     "logged": false
 }
-```
+´´´
