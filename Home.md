@@ -29,6 +29,7 @@ Para agregar una página, crearla y luego agregarla a la tabla correspondiente, 
 |[Troubleshooting: Lombok](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Instalacion-Lombok) |Tutorial sobre instalacion de Lombok, el cual es parte fundamental para correr el entorno de SpringToolSuite.|
 |[Endpoint y Jsons de Resultados](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Result-endpoints-y-JSONs-asociados) |Listado con los diferentes endpoints y jsons de respuesta o de posteo de los resultados de juego.|
 |[Endpoint y Jsons de Planificaciones](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Planning-endpoints-y-JSONs-asociados) |Listado con los diferentes endpoints y jsons de respuesta o de posteo de las plannings creadas.|
+|[Endpoint y Jsons de Pacientes](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/Patient-endpoints-y-JSONs-asociados) |Listado con los diferentes endpoints y jsons de respuesta o de posteo de los pacientes.|
 
 ## [AgilMente Control Panel](https://github.com/Ultimo-Momento-Responsable/agilmente-cp)
 
