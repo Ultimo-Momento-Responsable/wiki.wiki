@@ -303,11 +303,11 @@
         }
     }
 ]
-´´´
+```
 
 ## Get localhost:8080/patient/lc{loginCode}<br>
 **JSON de ejemplo:**<br>
-´´´
+```
 {
     "id": 1,
     "firstName": "Julián",
@@ -319,4 +319,4 @@
     "enabled": false,
     "logged": false
 }
-´´´
+```
