@@ -13,7 +13,8 @@
       "gameId": 1,
       "maxNumberOfSessions": -1,
       "params": {
-        "FigureQuantity": "10"
+        "FigureQuantity": "10",
+        "VariableSize": true
       }
     }
   ]
