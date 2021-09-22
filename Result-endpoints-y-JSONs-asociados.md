@@ -228,3 +228,31 @@
     "encuentraAlNuevo": {}
 }
 ```
+
+## Get localhost:8080/results/encuentra-al-nuevo/{id}<br>
+**JSON de ejemplo:**<br>
+```
+{
+    "completeDatetime": "13-09-2021 17:39:50",
+    "canceled": true,
+    "mistakes": 1,
+    "successes": 1,
+    "timeBetweenSuccesses": [
+        2.224113
+    ],
+    "totalTime": 3.72883,
+    "game": "Encuentra al Nuevo",
+    "encuentraAlNuevoSessionId": null,
+    "id": 1,
+    "patient": "Julián Marquez",
+    "params": [
+        {
+            "id": 2,
+            "figureQuantity": 5,
+            "name": "figureQuantity",
+            "value": "5",
+            "spanishName": "Cantidad de Figuras"
+        }
+    ]
+}
+```
