@@ -1,5 +1,6 @@
 # Games
 ## Get http://localhost:8080/game<br>
+Trae todos los juegos cargados, junto a que parametros son permitidos en cada uno.
 **JSON de ejemplo:**<br>
 ```
 [
