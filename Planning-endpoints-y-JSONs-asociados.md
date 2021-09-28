@@ -13,7 +13,7 @@
       "gameId": 1,
       "maxNumberOfSessions": -1,
       "params": {
-        "maxLevel": "10",
+        "MaxLevel": "10",
         "VariableSize": true
       }
     }
