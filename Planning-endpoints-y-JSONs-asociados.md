@@ -13,7 +13,7 @@
       "gameId": 1,
       "maxNumberOfSessions": -1,
       "params": {
-        "FigureQuantity": "10",
+        "maxLevel": "10",
         "VariableSize": true
       }
     }
@@ -51,11 +51,11 @@
                     "id": 30,
                     "hayUnoRepetidoSession": {
                         "id": 18,
-                        "figureQuantity": {
+                        "maxLevel": {
                             "id": 18,
-                            "figureQuantity": 10,
-                            "spanishName": "Cantidad de Figuras",
-                            "name": "figureQuantity",
+                            "maxLevel": 10,
+                            "spanishName": "Nivel Máximo",
+                            "name": "maxLevel",
                             "value": "10"
                         },
                         "maximumTime": null,
@@ -72,8 +72,8 @@
                             "param": [
                                 {
                                     "id": 1,
-                                    "name": "Cantidad de Figuras",
-                                    "className": "FigureQuantity",
+                                    "name": "Nivel Máximo",
+                                    "className": "maxLevel",
                                     "type": 0,
                                     "maxValue": 20,
                                     "minValue": 3
@@ -92,25 +92,25 @@
                         "settedParams": [
                             {
                                 "id": 18,
-                                "figureQuantity": 10,
-                                "spanishName": "Cantidad de Figuras",
-                                "name": "figureQuantity",
+                                "maxLevel": 10,
+                                "spanishName": "Nivel Máximo",
+                                "name": "maxLevel",
                                 "value": "10"
                             }
                         ],
                         "endCondition": {
                             "id": 18,
-                            "figureQuantity": 10,
-                            "spanishName": "Cantidad de Figuras",
-                            "name": "figureQuantity",
+                            "maxLevel": 10,
+                            "spanishName": "Nivel Máximo",
+                            "name": "maxLevel",
                             "value": "10"
                         },
                         "name": "Encuentra al Repetido",
                         "params": [
                             {
                                 "id": 1,
-                                "name": "Cantidad de Figuras",
-                                "className": "FigureQuantity",
+                                "name": "Nivel Máximo",
+                                "className": "maxLevel",
                                 "type": 0,
                                 "maxValue": 20,
                                 "minValue": 3
@@ -130,11 +130,11 @@
                     "numberOfSessions": -1,
                     "gameSession": {
                         "id": 18,
-                        "figureQuantity": {
+                        "maxLevel": {
                             "id": 18,
-                            "figureQuantity": 10,
-                            "spanishName": "Cantidad de Figuras",
-                            "name": "figureQuantity",
+                            "maxLevel": 10,
+                            "spanishName": "Nivel Máximo",
+                            "name": "maxLevel",
                             "value": "10"
                         },
                         "maximumTime": null,
@@ -151,8 +151,8 @@
                             "param": [
                                 {
                                     "id": 1,
-                                    "name": "Cantidad de Figuras",
-                                    "className": "FigureQuantity",
+                                    "name": "Nivel Máximo",
+                                    "className": "maxLevel",
                                     "type": 0,
                                     "maxValue": 20,
                                     "minValue": 3
@@ -171,25 +171,25 @@
                         "settedParams": [
                             {
                                 "id": 18,
-                                "figureQuantity": 10,
-                                "spanishName": "Cantidad de Figuras",
-                                "name": "figureQuantity",
+                                "maxLevel": 10,
+                                "spanishName": "Nivel Máximo",
+                                "name": "maxLevel",
                                 "value": "10"
                             }
                         ],
                         "endCondition": {
                             "id": 18,
-                            "figureQuantity": 10,
-                            "spanishName": "Cantidad de Figuras",
-                            "name": "figureQuantity",
+                            "maxLevel": 10,
+                            "spanishName": "Nivel Máximo",
+                            "name": "maxLevel",
                             "value": "10"
                         },
                         "name": "Encuentra al Repetido",
                         "params": [
                             {
                                 "id": 1,
-                                "name": "Cantidad de Figuras",
-                                "className": "FigureQuantity",
+                                "name": "Nivel Máximo",
+                                "className": "maxLevel",
                                 "type": 0,
                                 "maxValue": 20,
                                 "minValue": 3
@@ -293,9 +293,9 @@
             "parameters": [
                 {
                     "id": 18,
-                    "figureQuantity": 10,
-                    "spanishName": "Cantidad de Figuras",
-                    "name": "figureQuantity",
+                    "maxLevel": 10,
+                    "spanishName": "Nivel Máximo",
+                    "name": "maxLevel",
                     "value": "10"
                 }
             ]
@@ -334,11 +334,11 @@
                 "id": 30,
                 "hayUnoRepetidoSession": {
                     "id": 18,
-                    "figureQuantity": {
+                    "maxLevel": {
                         "id": 18,
-                        "figureQuantity": 10,
-                        "spanishName": "Cantidad de Figuras",
-                        "name": "figureQuantity",
+                        "maxLevel": 10,
+                        "spanishName": "Nivel Máximo",
+                        "name": "maxLevel",
                         "value": "10"
                     },
                     "maximumTime": null,
@@ -355,8 +355,8 @@
                         "param": [
                             {
                                 "id": 1,
-                                "name": "Cantidad de Figuras",
-                                "className": "FigureQuantity",
+                                "name": "Nivel Máximo",
+                                "className": "maxLevel",
                                 "type": 0,
                                 "maxValue": 20,
                                 "minValue": 3
@@ -375,25 +375,25 @@
                     "settedParams": [
                         {
                             "id": 18,
-                            "figureQuantity": 10,
-                            "spanishName": "Cantidad de Figuras",
-                            "name": "figureQuantity",
+                            "maxLevel": 10,
+                            "spanishName": "Nivel Máximo",
+                            "name": "maxLevel",
                             "value": "10"
                         }
                     ],
                     "endCondition": {
                         "id": 18,
-                        "figureQuantity": 10,
-                        "spanishName": "Cantidad de Figuras",
-                        "name": "figureQuantity",
+                        "maxLevel": 10,
+                        "spanishName": "Nivel Máximo",
+                        "name": "maxLevel",
                         "value": "10"
                     },
                     "name": "Encuentra al Repetido",
                     "params": [
                         {
                             "id": 1,
-                            "name": "Cantidad de Figuras",
-                            "className": "FigureQuantity",
+                            "name": "Nivel Máximo",
+                            "className": "maxLevel",
                             "type": 0,
                             "maxValue": 20,
                             "minValue": 3
@@ -413,11 +413,11 @@
                 "numberOfSessions": -1,
                 "gameSession": {
                     "id": 18,
-                    "figureQuantity": {
+                    "maxLevel": {
                         "id": 18,
-                        "figureQuantity": 10,
-                        "spanishName": "Cantidad de Figuras",
-                        "name": "figureQuantity",
+                        "maxLevel": 10,
+                        "spanishName": "Nivel Máximo",
+                        "name": "maxLevel",
                         "value": "10"
                     },
                     "maximumTime": null,
@@ -434,8 +434,8 @@
                         "param": [
                             {
                                 "id": 1,
-                                "name": "Cantidad de Figuras",
-                                "className": "FigureQuantity",
+                                "name": "Nivel Máximo",
+                                "className": "maxLevel",
                                 "type": 0,
                                 "maxValue": 20,
                                 "minValue": 3
@@ -454,25 +454,25 @@
                     "settedParams": [
                         {
                             "id": 18,
-                            "figureQuantity": 10,
-                            "spanishName": "Cantidad de Figuras",
-                            "name": "figureQuantity",
+                            "maxLevel": 10,
+                            "spanishName": "Nivel Máximo",
+                            "name": "maxLevel",
                             "value": "10"
                         }
                     ],
                     "endCondition": {
                         "id": 18,
-                        "figureQuantity": 10,
-                        "spanishName": "Cantidad de Figuras",
-                        "name": "figureQuantity",
+                        "maxLevel": 10,
+                        "spanishName": "Nivel Máximo",
+                        "name": "maxLevel",
                         "value": "10"
                     },
                     "name": "Encuentra al Repetido",
                     "params": [
                         {
                             "id": 1,
-                            "name": "Cantidad de Figuras",
-                            "className": "FigureQuantity",
+                            "name": "Nivel Máximo",
+                            "className": "maxLevel",
                             "type": 0,
                             "maxValue": 20,
                             "minValue": 3
@@ -509,9 +509,9 @@
             "parameters": [
                 {
                     "id": 18,
-                    "figureQuantity": 10,
-                    "spanishName": "Cantidad de Figuras",
-                    "name": "figureQuantity",
+                    "maxLevel": 10,
+                    "spanishName": "Nivel Máximo",
+                    "name": "maxLevel",
                     "value": "10"
                 }
             ]
