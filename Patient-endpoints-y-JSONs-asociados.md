@@ -320,3 +320,21 @@
     "logged": false
 }
 ```
+
+## Get localhost:8080/patient/fn/{cadena-a-buscar}
+Filtro de pacientes por nombre o apellido
+**JSON de ejemplo:**<br>
+[donde {cadena-a-buscar} = "ju"] => [localhost:8080/patient/fn/ju]
+```
+{
+    "id": 1,
+    "firstName": "Julián",
+    "lastName": "Marquez",
+    "description": null,
+    "bornDate": "24-11-1996",
+    "city": "Villa María",
+    "loginCode": "274088",
+    "enabled": false,
+    "logged": false
+}
+```
