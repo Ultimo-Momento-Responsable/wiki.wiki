@@ -322,7 +322,7 @@
 ```
 
 ## Get localhost:8080/patient/fn/{cadena-a-buscar}
-Filtro de pacientes por nombre o apellido
+Filtro de pacientes por nombre o apellido<br>
 **JSON de ejemplo:**<br>
 [donde {cadena-a-buscar} = "ju"] => [localhost:8080/patient/fn/ju]
 ```
