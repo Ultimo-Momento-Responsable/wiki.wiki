@@ -34,6 +34,7 @@
 ```
 
 ## Get localhost:8080/patient<br>
+### Busqueda de página de pacientes, sin importar si están habilitados<br>
 **JSON de ejemplo:**<br>
 ```
 {
@@ -78,7 +79,84 @@
 }
 ```
 
+## Get localhost:8080/patient/activePatients<br>
+### Busqueda de página de pacientes activos, donde enabled = true<br>
+**JSON de ejemplo:**<br>
+```
+{
+  "content": [
+    {
+      "id": 1,
+      "firstName": "Julián",
+      "lastName": "Marquez",
+      "description": null,
+      "bornDate": "24-11-1996",
+      "city": "Villa María",
+      "loginCode": null,
+      "enabled": true,
+      "logged": false
+    },
+    {
+      "id": 3,
+      "firstName": "Patty",
+      "lastName": "Roides",
+      "description": null,
+      "bornDate": "12-10-1970",
+      "city": "Villa maria",
+      "loginCode": "312394",
+      "enabled": true,
+      "logged": false
+    }
+  ],
+  "pageable": {
+    "sort": {
+      "sorted": false,
+      "unsorted": true,
+      "empty": true
+    },
+    "offset": 0,
+    "pageSize": 20,
+    "pageNumber": 0,
+    "unpaged": false,
+    "paged": true
+  },
+  "last": true,
+  "totalPages": 1,
+  "totalElements": 2,
+  "size": 20,
+  "number": 0,
+  "sort": {
+    "sorted": false,
+    "unsorted": true,
+    "empty": true
+  },
+  "first": true,
+  "numberOfElements": 2,
+  "empty": false
+}
+```
+
 ## Get localhost:8080/patient/listed<br>
+### Busqueda de lista de pacientes activos, donde enabled = true<br>
+**JSON de ejemplo:**<br>
+```
+[
+    {
+        "id": 1,
+        "firstName": "Julián",
+        "lastName": "Marquez",
+        "description": null,
+        "bornDate": "24-11-1996",
+        "city": "Villa María",
+        "loginCode": null,
+        "enabled": true,
+        "logged": false
+    }
+]
+```
+
+## Get localhost:8080/patient/listedAll<br>
+### Busqueda de lista de pacientes, sin importar si estan habilitados<br>
 **JSON de ejemplo:**<br>
 ```
 [
@@ -322,7 +400,7 @@
 ```
 
 ## Get localhost:8080/patient/fn/{cadena-a-buscar}
-### Filtro de pacientes por nombre o apellido, ignorando casing<br>
+### Filtro de pacientes por nombre o apellido, ignorando casing, verificando si enabled = true<br>
 **JSON de ejemplo:**<br>
 _[donde {cadena-a-buscar} = "ju"] => [localhost:8080/patient/fn/ju]_
 ```
