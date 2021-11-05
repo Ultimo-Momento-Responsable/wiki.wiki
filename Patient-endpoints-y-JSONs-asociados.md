@@ -416,3 +416,36 @@ _[donde {cadena-a-buscar} = "ju"] => [localhost:8080/patient/fn/ju]_
     "logged": false
 }
 ```
+
+## Post localhost:8080/patient/comment
+### Agrega un comentario al paciente<br>
+**JSON de ejemplo:**<br>
+```
+{ 
+    "patientId": 1,
+    "comment": "El paciente presenta problemas para reconocer ciertas figuras",
+    "professionalFirstName": "Jorgelina",
+    "professionalLastName": "Cordero"
+}
+```
+
+## Post localhost:8080/patient/editComment
+### Edita un comentario del paciente<br>
+**JSON de ejemplo:**<br>
+```
+{ 
+    "patientId": 1,
+    "commentId": 1,
+    "comment": "El paciente presenta problemas para memorizar ciertas figuras"
+}
+```
+
+## Post localhost:8080/patient/deleteComment
+### Elimina un comentario del paciente<br>
+**JSON de ejemplo:**<br>
+```
+{ 
+    "patientId": 1,
+    "commentId": 1
+}
+```
