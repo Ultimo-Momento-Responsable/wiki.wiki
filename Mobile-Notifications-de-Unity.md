@@ -18,6 +18,10 @@ Aparentemente el problema podría ser resuelto usando el mismo plugin porque per
 
 Cuando el usuario abre la app y se encuentra una nueva planning, se puede setear para que el plugin guarde una notificación en `fecha - now` (segundos). Hay que tener cuidado de que esté bien configurado para que al reiniciar el dispositivo no se pierdan las notificaciones: [https://docs.unity3d.com/Packages/com.unity.mobile.notifications@1.4/manual/Settings.html#Reschedule-Notifications-on-Device-Restart](https://docs.unity3d.com/Packages/com.unity.mobile.notifications@1.4/manual/Settings.html#Reschedule-Notifications-on-Device-Restart)
 
+# Configuración de permisos
+
+Es necesario configurar los permisos de Android para que funcionen las push. Esto se explica en el siguiente link.
+
 # (Si hay tiempo) Prueba de concepto.
 
 Las notificaciones de Unity se pueden ver en este repositorio:
