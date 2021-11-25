@@ -49,13 +49,13 @@ El próximo paso es entrar a la rama `main` y buscar los commits de revert de la
 
 De ser así, en la rama `develop`, buscamos el commit original (¡no el revert!), y lo duplicamos a nuestra rama `deploy/cherrypick-for-x.y.z`. Esto se hace en la GUI arrastrando el commit desde el `History` al menú desplegable de las ramas y finalmente a nuestra rama. 
 
-Untitled 1
+![Duplicar commit GitHub Desktop](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled.png)
 
 Esto va a volver a publicar los cambios que fueron revertidos el deploy anterior en `main`, después de mergear nuestra rama de deploy.
 
 Por ejemplo, si tenemos un commit `Revert "Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help"` y sabemos que la feature `AM-239` está terminada, deberíamos duplicar el commit `Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help` a nuestra rama para que los cambios lleguen a `main`.
 
-![Untitled](Co%CC%81mo%20deployar%20AgilMente%20169af555a0004cb9bbdb5ed1a603d7fb/Untitled%201.png)
+![Commits revertidos y originales](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%201.png)
 
 Se repite lo mismo por cada revert que haya en el proyecto.
 
@@ -134,7 +134,7 @@ Antes de compilar Spring, tenemos que asegurarnos que el `aplication.properties`
 
 Para compilar Spring, lo que tenemos que hacer es abrir el STS y en el explorador hacer click derecho sobre el proyecto, `Run As ➡️ 9 Maven install`.
 
-![Untitled](Co%CC%81mo%20deployar%20AgilMente%20169af555a0004cb9bbdb5ed1a603d7fb/Untitled%202.png)
+![Compilar proyecto en STS](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%202.png)
 
 El archivo resultante, va a estar en `target/agilmente-core-x.y.z.jar`.
 
@@ -178,9 +178,12 @@ Si todo está en orden, hacemos click en `Build`. Unity nos va a pedir que selec
 
 **Unity .exe(`agilmente`)**
 
+> ℹ️Este compilado es para que lo pueda probar Jorgelina.
+> 
+
 Es igual al anterior, pero tenemos que cambiar la plataforma a Windows y el tamaño de la pantalla en `Player Settings` (esta opción está en las `Build Settings`) a 360x640.
 
-![Untitled](Co%CC%81mo%20deployar%20AgilMente%20169af555a0004cb9bbdb5ed1a603d7fb/Untitled%203.png)
+![Compilar proyecto en Unity](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%203.png)
 
 > ℹ️También es importante asegurarnos que no es posible resizear la ventana, dado que actualmente hay problemas con los cambios de aspect ratio.
 > 
@@ -191,11 +194,11 @@ Unity va a hacernos elegir una carpeta y en esa carpeta va a poner todos los arc
 
 Una vez que tenemos los archivos compilados, lo único que nos queda es subir todo a GitHub para poder bajarlo en el servidor. Abrimos el repositorio y nos vamos a la sección de releases:
 
-![Untitled](Co%CC%81mo%20deployar%20AgilMente%20169af555a0004cb9bbdb5ed1a603d7fb/Untitled%204.png)
+![Pantalla del repositorio](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%204.png)
 
 Nos va a redirigir a la última release. Nosotros vamos a ir a ver todas las releases usando el botón correspondiente:
 
-![Untitled](Co%CC%81mo%20deployar%20AgilMente%20169af555a0004cb9bbdb5ed1a603d7fb/Untitled%205.png)
+![Pantalla de última release](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%205.png)
 
 y vamos a seleccionar la opción `Draft a new release`. Se nos va a aparecer un formulario que tenemos que llenar con lo siguiente:
 
@@ -214,7 +217,7 @@ Una vez hecho esto, publicamos la release.
 
 Para conectarnos al servidor, tenemos que entrar a la IP `https://24.232.158.21:8006/`, con las credenciales que están en el Discord. Ingresamos al nodo agilmente en el CT `200 (agilmente-prod)`, y hacemos click en la consola.
 
-![Untitled](Co%CC%81mo%20deployar%20AgilMente%20169af555a0004cb9bbdb5ed1a603d7fb/Untitled%206.png)
+![Proxmox VE](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%206.png)
 
 **Apache**
 
