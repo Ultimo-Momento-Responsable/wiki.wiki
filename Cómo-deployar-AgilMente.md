@@ -45,18 +45,13 @@ Creamos una rama local en git a partir de `develop` para los cambios del deploy 
 
 ### Duplicar commits revertidos
 
-El próximo paso es entrar a la rama `main` y buscar los commits de revert de las funcionalidades que no entraron en el deploy pasado. Para cada commit verificamos si la funcionalidad se terminó en este sprint. 
+El próximo paso es entrar a la rama `main` y buscar los commits de revert de las funcionalidades que no entraron en el deploy pasado. Para cada commit verificamos si la funcionalidad se terminó en este sprint en el Jira.
 
-De ser así, en la rama `develop`, buscamos el commit original (¡no el revert!), y lo duplicamos a nuestra rama `deploy/cherrypick-for-x.y.z`. Esto se hace en la GUI arrastrando el commit desde el `History` al menú desplegable de las ramas y finalmente a nuestra rama. 
+De ser así, seleccionamos el commit en GitHub Desktop y hacemos `click derecho ➡️ Revert changes in commit`. Una vez terminado esto, pusheamos los cambios a `main`.
 
-![Duplicar commit GitHub Desktop](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled.png)
+Esto va a volver a publicar los cambios que fueron revertidos el deploy anterior.
 
-> 💡Se puede hacer seleccionando varios commits a la vez.
-> 
-
-Esto va a volver a publicar los cambios que fueron revertidos el deploy anterior en `main`, después de mergear nuestra rama de deploy.
-
-Por ejemplo, si tenemos un commit `Revert "Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help"` y sabemos que la feature `AM-239` está terminada, deberíamos duplicar el commit `Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help` a nuestra rama para que los cambios lleguen a `main`.
+Por ejemplo, si tenemos un commit `Revert "Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help"` y sabemos que la feature `AM-239` está terminada, deberíamos revertirlo, lo que creará un commit `Revert "Revert "Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help""` en `main`.
 
 ![Commits revertidos y originales](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%201.png)
 
@@ -71,6 +66,9 @@ Pasamos a revisar los cambios de este sprint. Tenemos que volver a la rama que c
 - Qué bugs de front **no** están terminadas.
 
 Cuando alguna no está terminada, entonces en GitHub Desktop busco en el historial de la rama el commit del merge correspondiente a ese cambio (generalmente tiene el id de la issue, por lo que es fácil de encontrar), por ejemplo, `Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help`. Lo selecciono, y le hago click derecho, `Revert changes in commit`. Esto genera un nuevo commit `Revert "Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help"` que elimina los cambios del anterior.
+
+> ❗ Es importante tener cuidado con los merge correspondientes a fixes que se realizaron después de la PR original. Es decir, no sólo tenemos que revertir la funcionalidad, si no cualquier fix que se haya introducido después a la misma.
+> 
 
 > ℹ️ No hace falta revertir los commits "internos" de cada PR. Con revertir el commit de la PR alcanza para que los cambios no entren.
 > 
@@ -123,7 +121,7 @@ ionic build --prod
 
 Esto borra el compilado anterior, y crea una carpeta en el proyecto `www` donde estarán todos los archivos.
 
-Finalmente, vamos a entrar a la carpeta `www` y crear un archivo `.zip` con todo su contenido. 
+Finalmente, vamos a entrar a la carpeta `www` y crear un archivo `.zip` con todo su contenido.
 
 > 💡Es más cómodo comprimir el contenido de la carpeta que la carpeta en sí. No es absolutamente necesario, pero hace que el deploy en cuestión sea más fácil.
 > 
@@ -140,16 +138,6 @@ Para compilar Spring, lo que tenemos que hacer es abrir el STS y en el explorado
 ![Compilar proyecto en STS](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%202.png)
 
 El archivo resultante, va a estar en `target/agilmente-core-x.y.z.jar`.
-
-**Opciones para deployar cambios en la base de datos**
-
-Si se hicieron cambios en la base de datos, se tiene que revisar caso por caso, y no hay un procedimiento específico para hacerlo. Lo ideal sería que no se pierdan los datos, pero en estas primeras etapas del proyecto no importa demasiado.
-
-Algunas opciones son:
-
-- Correr Spring localmente, y hacer que se creen las tablas vacías en postgres. Crear un backup de prod con los datos en sql y correr las consultas en local para que se carguen a las tablas vacías. Corregir los errores que surjan, backupear de nuevo y cargarlo en prod.
-- Correr Spring localmente para que se creen las tablas con los datos. Crear un backup y subirlo a prod.
-- Hacer la opción 1 en prod. Requiere compilar dos veces Spring, para que uno de los compilados tenga el `drop-create`.
 
 **Unity .apk (`agilmente`)**
 
@@ -208,10 +196,10 @@ y vamos a seleccionar la opción `Draft a new release`. Se nos va a aparecer un 
 - En el menú desplegable `Choose a tag`, vamos a buscar `x.y.z` y hacer click en `+ Create new tag x.y.z on publish`.
 - En el menú desplegable `Target: develop` vamos a seleccionar la rama `main`.
 - En `Release title` colocamos `Sprint y:` seguido de una breve descripción de los objetivos del sprint.
-- En la descripción, ponemos lo mismo que pusimos en la PR. Una lista de las features que se agregan, junto con links a las issues correspondientes.
+- En la descripción, ponemos una breve descripción (Ej: Deploy de Sprint 11) y hacemos click en `+ Auto-generate release notes`. Esto dejará sentado todos los cambios que se hicieron en la release.
 - Y por último, en el campo para adjuntar archivos binarios, agregamos el compilado del proyecto (archivo .zip, .jar, .apk, etc.).
 
-Una vez hecho esto, publicamos la release. 
+Una vez hecho esto, publicamos la release.
 
 > 💡Dejar la página de la release abierta. La vamos a necesitar cuando trabajemos sobre el server.
 > 
@@ -237,14 +225,13 @@ Luego, tenemos que ejecutar los siguientes comandos:
 
 ```bash
 rm -R /var/www/html/*
-cp ./www.zip /var/www/html
-unzip /var/www/html/www.zip
+unzip ./www.zip -d /var/www/html
 ```
 
 > ❗Si comprimiste la carpeta `www` en lugar del contenido, entonces tenés que hacer el paso extra de mover las cosas de `/var/www/html/www` a `/var/www/html`.
 > 
 
-Lo que estamos haciendo es borrar el compilado de la versión anterior y copiar el nuevo en la carpeta root de Apache. Una vez hecho esto, verificar el servicio de `agilmente-cp` que debería estar funcionando en `http://24.232.158.21:8100/`.
+Lo que estamos haciendo es borrar el compilado de la versión anterior y copiar el nuevo en la carpeta root de Apache. Una vez hecho esto, verificar el servicio de `agilmente-cp` que debería estar funcionando en `http://24.232.158.21/`.
 
 **Spring**
 
@@ -266,6 +253,18 @@ systemctl start agilmente-core
 ```
 
 Luego de unos minutos el servicio debería estar corriendo y funcionando en `http://24.232.158.21:8080/`.
+
+**Opciones para deployar cambios en la base de datos**
+
+Si se hicieron cambios en la base de datos, se tiene que revisar caso por caso, y no hay un procedimiento específico para hacerlo. Lo ideal sería que no se pierdan los datos, pero en estas primeras etapas del proyecto no importa demasiado.
+
+Necesitamos una mejor forma de hacer esto.
+
+Algunas opciones son:
+
+- Correr Spring localmente, y hacer que se creen las tablas vacías en postgres. Crear un backup de prod con los datos en sql y correr las consultas en local para que se carguen a las tablas vacías. Corregir los errores que surjan, backupear de nuevo y cargarlo en prod.
+- Correr Spring localmente para que se creen las tablas con los datos. Crear un backup y subirlo a prod.
+- Hacer la opción 1 en prod. Requiere compilar dos veces Spring, para que uno de los compilados tenga el `drop-create`.
 
 > ℹ️No es necesario deployar Unity.
 > 
