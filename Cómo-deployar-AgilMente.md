@@ -141,22 +141,13 @@ El archivo resultante, va a estar en `target/agilmente-core-x.y.z.jar`.
 
 **Unity .apk (`agilmente`)**
 
-Abrimos el proyecto en el editor de Unity. Lo primero que tenemos que hacer es setear el entorno de producción. Para esto, vamos a abrir el archivo `Assets/Resources/Scripts/SendData.cs` y cambiar la línea:
-
-```csharp
-public static string IP = IP_DEV;
-```
-
-por la línea:
+Abrimos el proyecto en el editor de Unity. Revisar que esté bien seteado el entorno de producción. Para esto, vamos a abrir el archivo `Assets/Resources/Scripts/SendData.cs` y tiene que estar la línea:
 
 ```csharp
 public static string IP = IP_PROD;
 ```
 
 > 💡Esto es más rápido si lo hacemos con un editor de texto en vez de VisualStudio.
-> 
-
-> 💡Esto habría que comitearlo a `main` para que no haya que cambiarlo cada vez.
 > 
 
 Una vez hecho esto, en el editor abrimos el menú `File ➡️ Build Settings...` y en la ventana que se abre verificamos lo siguiente:
