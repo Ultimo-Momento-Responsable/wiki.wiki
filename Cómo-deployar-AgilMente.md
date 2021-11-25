@@ -26,7 +26,7 @@
 Lo primero que tenemos que hacer es revisar qué cambios tienen que entrar al deploy. Para cada proyecto, lo que vamos a hacer es:
 
 1. Actualizar proyectos.
-2. Armar una rama para los cambios de main.
+2. Armar una rama para los cambios de `main`.
 3. Revisar los cambios que quedaron del deploy anterior y duplicar el commit.
 4. Ir proyecto por proyecto revisando qué users/issues/bugs están en la columna de terminado del Jira y revertirlos.
 5. Cambiar la versión del proyecto.
@@ -64,7 +64,7 @@ Se repite lo mismo por cada revert que haya en el proyecto.
 
 ### Revertir cambios que no entran de este sprint
 
-Pasamos a revisar los cambios de este sprint. Tenemos que volver a la rama `develop`. Lo que yo hago es ver en el Jira:
+Pasamos a revisar los cambios de este sprint. Tenemos que volver a la rama que creamos `deploy/cherrypick-for-x.y.z`. Lo que yo hago es ver en el Jira:
 
 - Qué issues de front **no** están terminadas.
 - Qué historias de front **no** están terminadas.
