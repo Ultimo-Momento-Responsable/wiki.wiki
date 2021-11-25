@@ -51,6 +51,9 @@ De ser así, en la rama `develop`, buscamos el commit original (¡no el revert!)
 
 ![Duplicar commit GitHub Desktop](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled.png)
 
+> 💡Se puede hacer seleccionando varios commits a la vez.
+> 
+
 Esto va a volver a publicar los cambios que fueron revertidos el deploy anterior en `main`, después de mergear nuestra rama de deploy.
 
 Por ejemplo, si tenemos un commit `Revert "Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help"` y sabemos que la feature `AM-239` está terminada, deberíamos duplicar el commit `Merge pull request #80 from Ultimo-Momento-Responsable/feature/AM-239_param_contextual_help` a nuestra rama para que los cambios lleguen a `main`.
