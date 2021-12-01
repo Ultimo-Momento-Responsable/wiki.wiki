@@ -219,10 +219,19 @@ rm -R /var/www/html/*
 unzip ./www.zip -d /var/www/html
 ```
 
+> ❗Es posible que esto no funcione si el compilado viejo estaba en la carpeta del usuario root. Si existía el archivo, wget lo guarda como ´www.zip.1´.
+> 
+
 > ❗Si comprimiste la carpeta `www` en lugar del contenido, entonces tenés que hacer el paso extra de mover las cosas de `/var/www/html/www` a `/var/www/html`.
 > 
 
 Lo que estamos haciendo es borrar el compilado de la versión anterior y copiar el nuevo en la carpeta root de Apache. Una vez hecho esto, verificar el servicio de `agilmente-cp` que debería estar funcionando en `http://24.232.158.21/`.
+
+Finalmente, debemos borrar el archivo `www.zip` para evitar problemas en el próximo deploy.
+
+```bash
+rm ./www.zip
+```
 
 **Spring**
 
