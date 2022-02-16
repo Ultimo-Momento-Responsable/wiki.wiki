@@ -13,5 +13,6 @@ Componente que se aplica sobre el canvas que permite controlar la escala de todo
 * **Constant Physical Size:** Hace que los elementos UI mantengan el mismo tamaño físico sin importar el tamaño de la pantalla o resolución.
 
 ## Anchors
+Existe una propiedad de los RectTransforms llamado **Anchor**, donde al hacer que el padre de los elementos UI sea el Canvas contenedor se lo puede anclar a una posición tal que al cambiar la forma o tamaño del canvas el elemento preserve su posición relativa.
 ## Aspect Ratio Fitter
 ## Device Simulator
