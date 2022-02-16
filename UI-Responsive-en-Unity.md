@@ -25,6 +25,7 @@ Cuando un Rect Transform se modifica su tamaño el cambio de tamaño se realiza 
 * **Height Controls Width:** El ancho se modifica relacionado a la altura.
 * **Fit In Parent:** El ancho, altura, posicion y anchors se ajustan automaticamente para que se ajuste a su parent manteniendo el aspect ratio
 * **Envelope Parent:** El ancho, altura, posicion y anchors se ajustan automaticamente para cubrir el área entera del parent mientras mantiene el aspect ratio, pudiendo extenderse mas alla del parent.
+
 ## Device Simulator
 Un paquete para el editor de Unity que incluye funcionalidades tales como:
 * Ajustar el tamaño del layout segun dispositivos precargados.
