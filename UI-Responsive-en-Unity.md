@@ -41,4 +41,5 @@ Un paquete para el editor de Unity que incluye funcionalidades tales como:
 * Rotación de la pantalla.
 * Agregar resoluciones personalizadas para soportar dispositivos no incluidos en el paquete.
 Esto permite de forma más fácil probar resoluciones y diferentes configuraciones de dispositivos para detectar problemas.
+
 [Enlace al paquete Device Simulator.](https://docs.unity3d.com/Packages/com.unity.device-simulator@3.0/manual/index.html)
