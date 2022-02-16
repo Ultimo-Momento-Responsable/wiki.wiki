@@ -24,3 +24,10 @@ Cuando un Rect Transform se modifica su tamaño el cambio de tamaño se realiza 
 * **Fit In Parent:** El ancho, altura, posicion y anchors se ajustan automaticamente para que se ajuste a su parent manteniendo el aspect ratio
 * **Envelope Parent:** El ancho, altura, posicion y anchors se ajustan automaticamente para cubrir el área entera del parent mientras mantiene el aspect ratio, pudiendo extenderse mas alla del parent.
 ## Device Simulator
+Un paquete para el editor de Unity que incluye funcionalidades tales como:
+* Ajustar el tamaño del layout segun dispositivos precargados.
+* Observar un overlay del dispositivo para detectar cuestiones tales como: notches de celular que bloqueen parte de la pantalla.
+* Rotación de la pantalla.
+* Agregar resoluciones personalizadas para soportar dispositivos no incluidos en el paquete.
+Esto permite de forma más fácil probar resoluciones y diferentes configuraciones de dispositivos para detectar problemas.
+[Enlace al paquete Device Simulator.](https://docs.unity3d.com/Packages/com.unity.device-simulator@3.0/manual/index.html)
