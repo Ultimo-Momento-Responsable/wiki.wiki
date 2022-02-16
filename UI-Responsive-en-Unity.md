@@ -17,6 +17,14 @@ Componente que se aplica sobre el canvas que permite controlar la escala de todo
 ## Anchors
 Existe una propiedad de los RectTransforms llamado **Anchor**, donde al hacer que el padre de los elementos UI sea el Canvas contenedor se lo puede anclar a una posición tal que al cambiar la forma o tamaño del canvas el elemento preserve su posición relativa.
 
+De ser necesario, los anclajes permiten que el hijo se estire junto con el alto o ancho del padre. Cada esquina del rectangulo tiene un offset fijo a su ancla correspondiente, de esta forma las diferentes esquinas pueden anclarse a diferentes puntos del padre.
+
+The positions of the anchors are defined in fractions (or percentages) of the parent rectangle width and height. 0.0 (0%) corresponds to the left or bottom side, 0.5 (50%) to the middle, and 1.0 (100%) to the right or top side. But anchors are not limited to the sides and middle; they can be anchored to any point within the parent rectangle.
+
+Las posiciones de las anclas se definen en porcentajes del padre e inician desde la izquierda y abajo del padre siendo:
+* 0%: Borde izquierdo o inferior del padre.
+* 100%: Borde derecho o superior del padre.
+
 ## Aspect Ratio Fitter
 Un componente que permite controlar el tamaño de su propio elemento. Puede ajustarse a lo alto o a lo ancho. No toma en cuenta la información del layout tal como el tamaño mínimo y tamaño preferido.
 Cuando un Rect Transform se modifica su tamaño el cambio de tamaño se realiza alrededor del pivot. Esto significa que el pivot puede ser utilizado para controlar la alineación del rectángulo.
