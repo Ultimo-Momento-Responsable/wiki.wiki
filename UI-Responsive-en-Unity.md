@@ -6,6 +6,8 @@ Para poder crear una UI Responsive en Unity se pueden utilizar los siguientes co
 * Aspect Ratio Fitter
 * Device Simulator
 
+Estos componentes y paquetes se utilizan en conjunto para lograr un resultado deseado en los distintos dispositivos donde pueda correr la aplicación. Lograr que la aplicación sea adaptable a cualquier combinación de pantalla y dispositivo requiere muchas pruebas y ajustes que logren una buena solución.
+
 ## Canvas Scaler
 Componente que se aplica sobre el canvas que permite controlar la escala de todo lo que se encuentre dentro del canvas.
 **Propiedades importantes de UI Scale Mode:**
