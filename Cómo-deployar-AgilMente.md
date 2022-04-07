@@ -110,7 +110,8 @@ No es necesario cambiar la IP de Spring ya que el mismo se conecta localmente so
 
 En este momento, aprovechamos para actualizar la versión del proyecto. Cada proyecto se hace de forma distinta, pero la idea es actualizarla para que quede en `x.y.z` antes de la PR.
 
-- **Unity**: desde Unity, `Edit ➡️ Project Settings... ➡️ Player ➡️ Version`. Este cambio se replica tanto en el .apk como el .exe.
+- **Unity**: desde Unity, `Edit ➡️ Project Settings... ➡️ Player ➡️ Version`. Este cambio se replica tanto en el `.apk` como el `.exe`.
+
 También se puede editar sin abrir Unity, cambiando el archivo `ProjectSettings/ProjectSettings.asset` en la línea `bundleVersion: x.y.z`.
 - **Spring**: en el `pom.xml`.
 - **Ionic**: en el `package.json`.
