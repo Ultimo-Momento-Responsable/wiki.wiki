@@ -75,6 +75,25 @@ Cuando alguna no está terminada, entonces en GitHub Desktop busco en el histori
 
 Se hace lo mismo con todas las issues/users/bugs del proyecto.
 
+### Actualizar IPs para producción
+
+En este paso se debe asegurar que las diferentes partes de la aplicación responderán al dominio utilizado en producción `www.agilmente.tk`
+
+**Ionic (`agilmente-cp`)**: En el componente `app\src\environments\environment.prod.ts` el campo ip debe ser:
+ ```typescript
+ip: "agilmente.tk"
+```
+**Unity .apk (`agilmente`)**
+
+Abrimos el proyecto en el editor de Unity. Revisar que esté bien seteado el entorno de producción. Para esto, vamos a abrir el archivo `Assets/Resources/Scripts/SendData.cs` y tiene que estar la línea:
+
+```csharp
+public static string IP = IP_PROD;
+```
+
+> 💡Esto es más rápido si lo hacemos con un editor de texto en vez de VisualStudio.
+> 
+
 ### Actualizar versionado de proyectos
 
 En este momento, aprovechamos para actualizar la versión del proyecto. Cada proyecto se hace de forma distinta, pero la idea es actualizarla para que quede en `x.y.z` antes de la PR.
