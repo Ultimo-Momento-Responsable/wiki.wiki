@@ -311,7 +311,9 @@ Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-test_x.
 **Spring (`agilmente-core`)**
 
 En `application.properties` cerciorar que este la linea `server.port=8009` al principio del documento.
-En `pom.xml` cambiar `<version>` a `x.y.z-test`
+
+En `pom.xml` cambiar `<version>` a `x.y.z-test`.
+
 Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-core-test_x.y.z` para poder diferenciarlo.
 
 **Unity (`agilmente`)**
