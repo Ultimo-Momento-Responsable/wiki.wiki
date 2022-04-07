@@ -96,6 +96,9 @@ public static string IP = IP_PROD;
 > 💡Esto es más rápido si lo hacemos con un editor de texto en vez de VisualStudio.
 > 
 
+**Spring (`agilmente-core`)**
+No es necesario cambiar la IP de Spring ya que el mismo se conecta localmente sobre el servidor a la base de datos
+
 ### Actualizar versionado de proyectos
 
 En este momento, aprovechamos para actualizar la versión del proyecto. Cada proyecto se hace de forma distinta, pero la idea es actualizarla para que quede en `x.y.z` antes de la PR.
