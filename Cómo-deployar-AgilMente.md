@@ -16,6 +16,7 @@
     3. [Crear nueva release](#crear-nueva-release).
     4. [Subir al servidor](#subir-compilados-al-servidor).
     5. [Verificar que los servicios funcionan](#verificar-que-los-servicios-funcionan).
+3. [Diferencias de deploy entre producción y test](#Diferencias-de-deploy-entre-producción-y-test).
 
 ## Revisar cambios que entran al deploy
 
