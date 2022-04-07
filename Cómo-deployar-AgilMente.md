@@ -304,23 +304,23 @@ Para deployar una versión de test (usada para probar funcionalidades experiment
 
 **Ionic (`agilmente-cp`)**
 
-No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`
+- No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`
 
-No se recomienda cambiar el nombre de versión en `package.lock` ya que se generan conflictos respecto a la sintaxis.
+- No se recomienda cambiar el nombre de versión en `package.lock` ya que se generan conflictos respecto a la sintaxis.
 
-Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-test_x.y.z` para poder diferenciarlo.
+- Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-test_x.y.z` para poder diferenciarlo.
 
 **Spring (`agilmente-core`)**
 
-En `application.properties` cerciorar que este la linea `server.port=8009` al principio del documento.
+- En `application.properties` cerciorar que este la linea `server.port=8009` al principio del documento.
 
-En `pom.xml` cambiar `<version>` a `x.y.z-test`.
+- En `pom.xml` cambiar `<version>` a `x.y.z-test`.
 
-Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-core-test_x.y.z` para poder diferenciarlo.
+- Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-core-test_x.y.z` para poder diferenciarlo.
 
 **Unity (`agilmente`)**
 
-En el archivo `Assets/Resources/Scripts/SendData.cs` tienen que estar las líneas:
+- En el archivo `Assets/Resources/Scripts/SendData.cs` tienen que estar las líneas:
 ```csharp
 public static string IP_PROD = "http://www.agilmente.tk:8009/";
 public static string IP_DEV = "http://localhost:8009/";
