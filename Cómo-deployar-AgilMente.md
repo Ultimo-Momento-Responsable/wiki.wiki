@@ -7,8 +7,9 @@
     2. [Crear rama](#crear-rama-para-cambios).
     3. [Revisar reverts](#duplicar-commits-revertidos).
     4. [Revisar cambios de este sprint](#revertir-cambios-que-no-entran-de-este-sprint).
-    5. [Actualizar versionado](#actualizar-versionado-de-proyectos).
-    6. [Armar PR](#armar-pr).
+    5. [Actualizar IPs para producción](#actualizar-ips-para-producción)
+    6. [Actualizar versionado](#actualizar-versionado-de-proyectos).
+    7. [Armar PR](#armar-pr).
 2. [Deployar](#deployar).
     1. [Mergear ramas y actualizar `main`](#mergear-ramas-y-actualizar-rama-principal).
     2. [Compilar proyectos](#compilar-proyectos).
