@@ -97,6 +97,7 @@ public static string IP = IP_PROD;
 > 
 
 **Spring (`agilmente-core`)**
+
 No es necesario cambiar la IP de Spring ya que el mismo se conecta localmente sobre el servidor a la base de datos
 
 ### Actualizar versionado de proyectos
