@@ -296,3 +296,12 @@ Algunas opciones son:
 ### Verificar que los servicios funcionan
 
 El último paso del deploy consiste en verificar haciendo un testing exploratorio muy básico que todos los servicios están funcionando correctamente (incluyendo la app de Unity).
+
+## Diferencias de deploy entre producción y test
+
+Para deployar una versión de test (usada para probar funcionalidades experimentales en un entorno no local), se deben redireccionar los puertos del dominio de `agilmente-cp` y `agilmente` a  a los puertos de test, y diferenciar las versiones con el sufijo `-test`.
+
+**Ionic (`agilmente-cp`)**
+No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`
+
+**Spring (`agilmente-core`)**
