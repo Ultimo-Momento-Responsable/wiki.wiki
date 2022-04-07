@@ -81,6 +81,7 @@ Se hace lo mismo con todas las issues/users/bugs del proyecto.
 En este paso se debe asegurar que las diferentes partes de la aplicación responderán al dominio utilizado en producción `www.agilmente.tk`
 
 **Ionic (`agilmente-cp`)** 
+
 En el componente `app\src\environments\environment.prod.ts` el campo ip debe ser:
  
 ```typescript
