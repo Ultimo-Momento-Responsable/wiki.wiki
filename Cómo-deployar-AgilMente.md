@@ -104,13 +104,14 @@ public static string IP = IP_PROD;
 
 **Spring (`agilmente-core`)**
 
-No es necesario cambiar la IP de Spring ya que el mismo se conecta localmente sobre el servidor a la base de datos
+No es necesario cambiar la IP de Spring ya que el mismo se conecta localmente sobre el servidor a la base de datos.
 
 ### Actualizar versionado de proyectos
 
 En este momento, aprovechamos para actualizar la versión del proyecto. Cada proyecto se hace de forma distinta, pero la idea es actualizarla para que quede en `x.y.z` antes de la PR.
 
-- **Unity**: desde Unity, `Edit ➡️ Project Settings... ➡️ Player ➡️ Version`. También se puede editar sin abrir Unity, cambiando el archivo `ProjectSettings/ProjectSettings.asset` en la línea `bundleVersion: x.y.z`.
+- **Unity**: desde Unity, `Edit ➡️ Project Settings... ➡️ Player ➡️ Version`. Este cambio se replica tanto en el .apk como el .exe.
+También se puede editar sin abrir Unity, cambiando el archivo `ProjectSettings/ProjectSettings.asset` en la línea `bundleVersion: x.y.z`.
 - **Spring**: en el `pom.xml`.
 - **Ionic**: en el `package.json`.
 
@@ -159,7 +160,7 @@ Finalmente, vamos a entrar a la carpeta `www` y crear un archivo `.zip` con todo
 
 **Spring (`agilmente-core`)**
 
-Antes de compilar Spring, tenemos que asegurarnos que el `aplication.properties` tiene la configuración correcta. El código está pineado en el canal de programación. Lo más importante es:
+Antes de compilar Spring, tenemos que asegurarnos que el `application.properties` tiene la configuración correcta. El código está pineado en el canal de programación. Lo más importante es:
 
 - Que esté puesto PostgreSQL como motor de base de datos.
 - Que la contraseña de la base de datos sea la de producción.
