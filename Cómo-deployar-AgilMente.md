@@ -30,7 +30,7 @@ Lo primero que tenemos que hacer es revisar qué cambios tienen que entrar al de
 2. Armar una rama para los cambios de `main`.
 3. Revisar los cambios que quedaron del deploy anterior y duplicar el commit.
 4. Ir proyecto por proyecto revisando qué users/issues/bugs están en la columna de terminado del Jira y revertirlos.
-5. Cambiar la versión del proyecto.
+5. Cambiar las IPs y versión del proyecto.
 6. Armar la PR.
 
 ### Actualizar proyecto
