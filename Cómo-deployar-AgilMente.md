@@ -305,7 +305,9 @@ Para deployar una versión de test (usada para probar funcionalidades experiment
 **Ionic (`agilmente-cp`)**
 
 No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`
+
 No se recomienda cambiar el nombre de versión en `package.lock` ya que se generan conflictos respecto a la sintaxis.
+
 Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-test_x.y.z` para poder diferenciarlo.
 
 **Spring (`agilmente-core`)**
