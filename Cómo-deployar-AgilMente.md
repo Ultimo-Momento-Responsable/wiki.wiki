@@ -302,6 +302,8 @@ El último paso del deploy consiste en verificar haciendo un testing exploratori
 
 Para deployar una versión de test (usada para probar funcionalidades experimentales en un entorno no local), se deben redireccionar los puertos del dominio a los puertos de test, y diferenciar las versiones con el sufijo `-test`.
 
+**La versión de test corre sobre el mismo dominio, por lo que para acceder solo debemos ingresar a `https://agilmente.tk:8009` en el navegador**
+
 **Ionic (`agilmente-cp`)**
 
 - No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`.
@@ -322,5 +324,3 @@ public static string IP_PROD = "http://www.agilmente.tk:8009/";
 public static string IP_DEV = "http://localhost:8009/";
 public static string IP = IP_PROD;
 ```
-
-**El sistema de test corre sobre el mismo dominio, por lo que para accederlo solo debemos ingresar a `https://agilmente.tk:8009`
