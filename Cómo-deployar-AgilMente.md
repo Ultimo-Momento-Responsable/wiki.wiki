@@ -304,7 +304,7 @@ Para deployar una versión de test (usada para probar funcionalidades experiment
 
 **Ionic (`agilmente-cp`)**
 
-- No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`
+- No es necesario realizar cambios sobre esta rama, sin embargo, debemos cerciorar que los puertos de todos los `.api.service.ts` utilicen el puerto `8009`.
 - No se recomienda cambiar el nombre de versión en `package.lock` ya que se generan conflictos respecto a la sintaxis.
 - Al subir el compilado al nodo, deberá llevar la nomenclatura `agilmente-test_x.y.z` para poder diferenciarlo.
 
@@ -322,3 +322,5 @@ public static string IP_PROD = "http://www.agilmente.tk:8009/";
 public static string IP_DEV = "http://localhost:8009/";
 public static string IP = IP_PROD;
 ```
+
+**El sistema de test corre sobre el mismo dominio, por lo que para accederlo solo debemos ingresar a `https://agilmente.tk:8009`
