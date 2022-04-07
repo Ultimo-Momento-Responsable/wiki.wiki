@@ -89,7 +89,11 @@ ip: "agilmente.tk"
 ```
 **Unity .apk (`agilmente`)**
 
-En el archivo `Assets/Resources/Scripts/SendData.cs` tiene que estar la línea:
+En el archivo `Assets/Resources/Scripts/SendData.cs` tienen que estar las líneas:
+
+```csharp
+public static string IP_PROD = "http://agilmente.tk:8080/";
+```
 
 ```csharp
 public static string IP = IP_PROD;
