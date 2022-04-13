@@ -300,7 +300,7 @@ El último paso del deploy consiste en verificar haciendo un testing exploratori
 
 **Todos los compilados generados deberán subirse y ejecutarse sobre el nodo de test CT 201 (agilmente-test)**
 
-La versión de test corre sobre el mismo dominio, por lo que para acceder solo debemos ingresar a `https://agilmente.tk:8009` en el navegador.
+La versión de test corre sobre el mismo dominio, por lo que para acceder solo debemos ingresar a `https://agilmente.tk:8008` en el navegador.
 
 Para deployar una versión de test (usada para probar funcionalidades experimentales en un entorno no local), se deben redireccionar los puertos del dominio a los puertos de test, y diferenciar las versiones con el sufijo `-test`.
 
