@@ -220,7 +220,7 @@ Una vez hecho esto, publicamos la release.
 
 ### Subir compilados al servidor
 
-Para conectarnos al servidor, tenemos que entrar a la IP `https://24.232.158.21:8006/`, con las credenciales que están en el Discord. Ingresamos al nodo agilmente en el CT `200 (agilmente-prod)`, y hacemos click en la consola.
+Para conectarnos al servidor, tenemos que entrar a la IP `https://181.166.66.224:8006/`, con las credenciales que están en el Discord. Ingresamos al nodo agilmente en el CT `200 (agilmente-prod)`, y hacemos click en la consola.
 
 ![Proxmox VE](https://github.com/Ultimo-Momento-Responsable/wiki/blob/main/Untitled%206.png)
 
