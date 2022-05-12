@@ -15,6 +15,7 @@ Para agregar una página, crearla y luego agregarla a la tabla correspondiente, 
 | Link | Descripción |
 |-|-|
 | [Ocultar bases de datos en pgAdmin](Ocultar-bases-de-datos-en-el-pgAdmin) | Tutorial para no mostrar las bases de datos que no usamos en el pgAdmin. |
+| [DEPLOY](https://github.com/Ultimo-Momento-Responsable/wiki/wiki/C%C3%B3mo-deployar-AgilMente) | Tutorial para DEPLOYAR BIEN SABROSO. |
 
 ## [AgilMente](https://github.com/Ultimo-Momento-Responsable/agilmente)
 
